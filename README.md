@@ -1,6 +1,6 @@
 # Routage OSPF et DNS Anycast sous Debian
 
-> Projet réalisé sur des VM VMware pendant ma formation **Administrateur système DevOps** (titre professionnel niveau 6, M2i). Auteur : Wahid EL MAGAES.
+> Projet réalisé **à quatre**, sur des VM VMware, pendant ma formation **Administrateur système DevOps** (titre professionnel niveau 6, M2i). Dépôt tenu par Wahid EL MAGAES.
 
 ## Résumé
 Trois routeurs Debian 13 échangent leurs routes avec **OSPF** (FRRouting). Ils sont reliés en triangle : si un lien tombe, le trafic prend l'autre chemin. Derrière deux d'entre eux, deux serveurs **DNS Unbound** partagent la même adresse, `10.0.0.1` (Anycast). Un client utilise une seule adresse DNS, et OSPF l'envoie vers le serveur le plus proche.
